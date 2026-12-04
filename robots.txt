@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /portal.html
+Sitemap: https://tarek344455.github.io/dar-khadija/sitemap.xml
